@@ -1,0 +1,1 @@
+/Users/mac/Documents/expense_tracker_frontend/android/app/build/intermediates/cxx/Debug/4h5r3k5n/obj/x86

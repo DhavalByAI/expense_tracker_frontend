@@ -1,0 +1,4 @@
+/Users/mac/Documents/expensetrackerfrontend_v0_RN/android/app/.cxx/RelWithDebInfo/u5g5i572/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+/Users/mac/Documents/expensetrackerfrontend_v0_RN/android/app/.cxx/RelWithDebInfo/u5g5i572/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+/Users/mac/Documents/expensetrackerfrontend_v0_RN/android/app/.cxx/RelWithDebInfo/u5g5i572/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+/Users/mac/Documents/expensetrackerfrontend_v0_RN/android/app/.cxx/RelWithDebInfo/u5g5i572/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir

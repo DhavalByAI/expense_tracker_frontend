@@ -1,0 +1,1 @@
+/Users/mac/Documents/expensetrackerfrontend_v0_RN/android/app/build/intermediates/cxx/RelWithDebInfo/u5g5i572/obj/x86

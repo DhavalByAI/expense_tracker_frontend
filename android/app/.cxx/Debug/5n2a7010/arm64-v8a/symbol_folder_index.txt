@@ -1,0 +1,1 @@
+/Users/mac/expense_tracker_frontend_react_native/android/app/build/intermediates/cxx/Debug/5n2a7010/obj/arm64-v8a
